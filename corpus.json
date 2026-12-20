@@ -1,1 +1,370 @@
-{"license_note":"Original educational passages authored for this project (project-owned text), each citing a public CDC source page for verification. No copyrighted guideline text reproduced. Demo only, not medical advice. Before any real-world use: clinician review and per-passage licence check for any added source text.","passages":[{"id":"htn-diagnosis-en","keywords":["hypertension","blood pressure","diagnosis","diagnosed","confirm","repeated","readings","doctor"],"lang":"en","licence":"original text; CDC source public domain","section":"1 Diagnosis","source":"MEDIGUIDE-HTN","text":"High blood pressure (hypertension) is usually confirmed with repeated readings on more than one occasion, because a single high reading can be temporary.","url":"https://www.cdc.gov/high-blood-pressure/about/index.html"},{"id":"htn-diagnosis-ar","keywords":["ارتفاع ضغط الدم","تشخيص","قياسات متكررة","قراءة"],"lang":"ar","licence":"original text; CDC source public domain","section":"1 التشخيص","source":"MEDIGUIDE-HTN","text":"يُؤكَّد ارتفاع ضغط الدم عادةً بقياسات متكررة في أكثر من مناسبة، لأن قراءة واحدة مرتفعة قد تكون مؤقتة.","url":"https://www.cdc.gov/high-blood-pressure/about/index.html"},{"id":"htn-lifestyle-en","keywords":["hypertension","blood pressure","salt","exercise","activity","weight","alcohol","smoking","lifestyle","lower"],"lang":"en","licence":"original text; CDC source public domain","section":"2 Lifestyle","source":"MEDIGUIDE-HTN","text":"Reducing salt, regular aerobic activity, weight management, limiting alcohol and not smoking all help lower blood pressure.","url":"https://www.cdc.gov/high-blood-pressure/about/index.html"},{"id":"htn-lifestyle-ar","keywords":["ضغط الدم","ملح","نشاط","وزن","تدخين","خفض"],"lang":"ar","licence":"original text; CDC source public domain","section":"2 نمط الحياة","source":"MEDIGUIDE-HTN","text":"تقليل الملح والنشاط البدني المنتظم وضبط الوزن والحد من الكحول وترك التدخين كلها تساعد على خفض ضغط الدم.","url":"https://www.cdc.gov/high-blood-pressure/about/index.html"},{"id":"dm-diagnosis-en","keywords":["diabetes","glucose","sugar","hba1c","fasting","diagnosis","test","testing"],"lang":"en","licence":"original text; CDC source public domain","section":"1 Diagnosis","source":"MEDIGUIDE-DM","text":"Diabetes testing commonly uses fasting glucose or HbA1c, and abnormal results are usually confirmed with repeat testing when there are no clear symptoms.","url":"https://www.cdc.gov/diabetes/testing/index.html"},{"id":"dm-diagnosis-ar","keywords":["سكري","سكر الدم","صائم","تراكمي","تشخيص","تحليل"],"lang":"ar","licence":"original text; CDC source public domain","section":"1 التشخيص","source":"MEDIGUIDE-DM","text":"يُشخَّص مرض السكري عادةً بتحليل سكر الدم الصائم أو السكر التراكمي، وتُؤكَّد النتائج غير الطبيعية بإعادة التحليل عند غياب أعراض واضحة.","url":"https://www.cdc.gov/diabetes/testing/index.html"},{"id":"dm-monitoring-en","keywords":["diabetes","hba1c","monitoring","control","treatment","regular"],"lang":"en","licence":"original text; CDC source public domain","section":"2 Monitoring","source":"MEDIGUIDE-DM","text":"Regular HbA1c monitoring helps the clinician judge diabetes control over time and adjust the treatment plan.","url":"https://www.cdc.gov/diabetes/testing/index.html"},{"id":"dm-monitoring-ar","keywords":["متابعة","سكر تراكمي","سيطرة","سكري","علاج","طبيب"],"lang":"ar","licence":"original text; CDC source public domain","section":"2 المتابعة","source":"MEDIGUIDE-DM","text":"متابعة السكر التراكمي بانتظام تساعد الطبيب على تقييم السيطرة على مرض السكري وتعديل خطة العلاج.","url":"https://www.cdc.gov/diabetes/testing/index.html"},{"id":"asthma-control-en","keywords":["asthma","inhaler","controller","daily","reliever","persistent","symptoms"],"lang":"en","licence":"original text; CDC source public domain","section":"1 Control","source":"MEDIGUIDE-ASTHMA","text":"Persistent asthma usually needs a daily controller inhaler, not only a reliever inhaler used during symptoms.","url":"https://www.cdc.gov/asthma/about/index.html"},{"id":"asthma-control-ar","keywords":["ربو","بخاخ","وقائي","يومي","مسكن","أعراض"],"lang":"ar","licence":"original text; CDC source public domain","section":"1 السيطرة","source":"MEDIGUIDE-ASTHMA","text":"الربو المستمر يحتاج عادةً إلى بخاخ وقائي يومي، وليس فقط بخاخًا مسكنًا يُستخدم عند ظهور الأعراض.","url":"https://www.cdc.gov/asthma/about/index.html"},{"id":"red-emergency-en","keywords":["emergency","chest pain","breathlessness","stroke","bleeding"],"lang":"en","licence":"original text; CDC source public domain","section":"1 Emergency","source":"MEDIGUIDE-RED","text":"Chest pain, severe breathlessness, stroke signs or severe bleeding need emergency care immediately, not home monitoring.","url":"https://www.cdc.gov/heart-disease/about/heart-attack.html"},{"id":"red-emergency-ar","keywords":["طوارئ","ألم الصدر","ضيق تنفس","سكتة","نزيف"],"lang":"ar","licence":"original text; CDC source public domain","section":"1 الطوارئ","source":"MEDIGUIDE-RED","text":"ألم الصدر أو ضيق التنفس الشديد أو علامات السكتة الدماغية أو النزيف الشديد تحتاج إلى رعاية طارئة فورًا، وليس متابعة منزلية.","url":"https://www.cdc.gov/heart-disease/about/heart-attack.html"}]}
+{
+  "license_note": "Original educational passages authored for this project (project-owned text), each citing a public CDC source page for verification. No copyrighted guideline text reproduced. Demo only, not medical advice. Before any real-world use: clinician review and per-passage licence check for any added source text.",
+  "passages": [
+    {
+      "id": "htn-diagnosis-en",
+      "keywords": [
+        "hypertension",
+        "blood pressure",
+        "diagnosis",
+        "diagnosed",
+        "confirm",
+        "repeated",
+        "readings",
+        "doctor"
+      ],
+      "lang": "en",
+      "licence": "original text; CDC source public domain",
+      "section": "1 Diagnosis",
+      "source": "MEDIGUIDE-HTN",
+      "text": "High blood pressure (hypertension) is usually confirmed with repeated readings on more than one occasion, because a single high reading can be temporary.",
+      "url": "https://www.cdc.gov/high-blood-pressure/about/index.html"
+    },
+    {
+      "id": "htn-diagnosis-ar",
+      "keywords": [
+        "ارتفاع ضغط الدم",
+        "تشخيص",
+        "قياسات متكررة",
+        "قراءة"
+      ],
+      "lang": "ar",
+      "licence": "original text; CDC source public domain",
+      "section": "1 التشخيص",
+      "source": "MEDIGUIDE-HTN",
+      "text": "يُؤكَّد ارتفاع ضغط الدم عادةً بقياسات متكررة في أكثر من مناسبة، لأن قراءة واحدة مرتفعة قد تكون مؤقتة.",
+      "url": "https://www.cdc.gov/high-blood-pressure/about/index.html"
+    },
+    {
+      "id": "htn-lifestyle-en",
+      "keywords": [
+        "hypertension",
+        "blood pressure",
+        "salt",
+        "exercise",
+        "activity",
+        "weight",
+        "alcohol",
+        "smoking",
+        "lifestyle",
+        "lower"
+      ],
+      "lang": "en",
+      "licence": "original text; CDC source public domain",
+      "section": "2 Lifestyle",
+      "source": "MEDIGUIDE-HTN",
+      "text": "Reducing salt, regular aerobic activity, weight management, limiting alcohol and not smoking all help lower blood pressure.",
+      "url": "https://www.cdc.gov/high-blood-pressure/about/index.html"
+    },
+    {
+      "id": "htn-lifestyle-ar",
+      "keywords": [
+        "ضغط الدم",
+        "ملح",
+        "نشاط",
+        "وزن",
+        "تدخين",
+        "خفض"
+      ],
+      "lang": "ar",
+      "licence": "original text; CDC source public domain",
+      "section": "2 نمط الحياة",
+      "source": "MEDIGUIDE-HTN",
+      "text": "تقليل الملح والنشاط البدني المنتظم وضبط الوزن والحد من الكحول وترك التدخين كلها تساعد على خفض ضغط الدم.",
+      "url": "https://www.cdc.gov/high-blood-pressure/about/index.html"
+    },
+    {
+      "id": "dm-diagnosis-en",
+      "keywords": [
+        "diabetes",
+        "glucose",
+        "sugar",
+        "hba1c",
+        "fasting",
+        "diagnosis",
+        "test",
+        "testing"
+      ],
+      "lang": "en",
+      "licence": "original text; CDC source public domain",
+      "section": "1 Diagnosis",
+      "source": "MEDIGUIDE-DM",
+      "text": "Diabetes testing commonly uses fasting glucose or HbA1c, and abnormal results are usually confirmed with repeat testing when there are no clear symptoms.",
+      "url": "https://www.cdc.gov/diabetes/testing/index.html"
+    },
+    {
+      "id": "dm-diagnosis-ar",
+      "keywords": [
+        "سكري",
+        "سكر الدم",
+        "صائم",
+        "تراكمي",
+        "تشخيص",
+        "تحليل"
+      ],
+      "lang": "ar",
+      "licence": "original text; CDC source public domain",
+      "section": "1 التشخيص",
+      "source": "MEDIGUIDE-DM",
+      "text": "يُشخَّص مرض السكري عادةً بتحليل سكر الدم الصائم أو السكر التراكمي، وتُؤكَّد النتائج غير الطبيعية بإعادة التحليل عند غياب أعراض واضحة.",
+      "url": "https://www.cdc.gov/diabetes/testing/index.html"
+    },
+    {
+      "id": "dm-monitoring-en",
+      "keywords": [
+        "diabetes",
+        "hba1c",
+        "monitoring",
+        "control",
+        "treatment",
+        "regular"
+      ],
+      "lang": "en",
+      "licence": "original text; CDC source public domain",
+      "section": "2 Monitoring",
+      "source": "MEDIGUIDE-DM",
+      "text": "Regular HbA1c monitoring helps the clinician judge diabetes control over time and adjust the treatment plan.",
+      "url": "https://www.cdc.gov/diabetes/testing/index.html"
+    },
+    {
+      "id": "dm-monitoring-ar",
+      "keywords": [
+        "متابعة",
+        "سكر تراكمي",
+        "سيطرة",
+        "سكري",
+        "علاج",
+        "طبيب"
+      ],
+      "lang": "ar",
+      "licence": "original text; CDC source public domain",
+      "section": "2 المتابعة",
+      "source": "MEDIGUIDE-DM",
+      "text": "متابعة السكر التراكمي بانتظام تساعد الطبيب على تقييم السيطرة على مرض السكري وتعديل خطة العلاج.",
+      "url": "https://www.cdc.gov/diabetes/testing/index.html"
+    },
+    {
+      "id": "asthma-control-en",
+      "keywords": [
+        "asthma",
+        "inhaler",
+        "controller",
+        "daily",
+        "reliever",
+        "persistent",
+        "symptoms"
+      ],
+      "lang": "en",
+      "licence": "original text; CDC source public domain",
+      "section": "1 Control",
+      "source": "MEDIGUIDE-ASTHMA",
+      "text": "Persistent asthma usually needs a daily controller inhaler, not only a reliever inhaler used during symptoms.",
+      "url": "https://www.cdc.gov/asthma/about/index.html"
+    },
+    {
+      "id": "asthma-control-ar",
+      "keywords": [
+        "ربو",
+        "بخاخ",
+        "وقائي",
+        "يومي",
+        "مسكن",
+        "أعراض"
+      ],
+      "lang": "ar",
+      "licence": "original text; CDC source public domain",
+      "section": "1 السيطرة",
+      "source": "MEDIGUIDE-ASTHMA",
+      "text": "الربو المستمر يحتاج عادةً إلى بخاخ وقائي يومي، وليس فقط بخاخًا مسكنًا يُستخدم عند ظهور الأعراض.",
+      "url": "https://www.cdc.gov/asthma/about/index.html"
+    },
+    {
+      "id": "red-emergency-en",
+      "keywords": [
+        "emergency",
+        "chest pain",
+        "breathlessness",
+        "stroke",
+        "bleeding"
+      ],
+      "lang": "en",
+      "licence": "original text; CDC source public domain",
+      "section": "1 Emergency",
+      "source": "MEDIGUIDE-RED",
+      "text": "Chest pain, severe breathlessness, stroke signs or severe bleeding need emergency care immediately, not home monitoring.",
+      "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html"
+    },
+    {
+      "id": "red-emergency-ar",
+      "keywords": [
+        "طوارئ",
+        "ألم الصدر",
+        "ضيق تنفس",
+        "سكتة",
+        "نزيف"
+      ],
+      "lang": "ar",
+      "licence": "original text; CDC source public domain",
+      "section": "1 الطوارئ",
+      "source": "MEDIGUIDE-RED",
+      "text": "ألم الصدر أو ضيق التنفس الشديد أو علامات السكتة الدماغية أو النزيف الشديد تحتاج إلى رعاية طارئة فورًا، وليس متابعة منزلية.",
+      "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html"
+    },
+    {
+      "id": "htn-home-en",
+      "keywords": [
+        "home",
+        "check",
+        "checking",
+        "measure",
+        "cuff",
+        "seated",
+        "record",
+        "often",
+        "blood pressure",
+        "hypertension"
+      ],
+      "lang": "en",
+      "licence": "original text; CDC source public domain",
+      "section": "3 Home monitoring",
+      "source": "MEDIGUIDE-HTN",
+      "text": "Home blood-pressure checks are most useful when taken seated after rest, with the right cuff size, and recorded over several days for the clinician to review.",
+      "url": "https://www.cdc.gov/high-blood-pressure/about/index.html"
+    },
+    {
+      "id": "htn-home-ar",
+      "keywords": [
+        "بيت",
+        "منزلي",
+        "قياس",
+        "أقيس",
+        "اقيس",
+        "كفة",
+        "جلوس",
+        "تسجيل",
+        "قراءات",
+        "ضغط الدم"
+      ],
+      "lang": "ar",
+      "licence": "original text; CDC source public domain",
+      "section": "3 القياس المنزلي",
+      "source": "MEDIGUIDE-HTN",
+      "text": "قياس ضغط الدم في البيت يكون أفيد عند الجلوس بعد الراحة، وبمقاس كفة مناسب، وتسجيل القراءات على مدى أيام ليراجعها الطبيب.",
+      "url": "https://www.cdc.gov/high-blood-pressure/about/index.html"
+    },
+    {
+      "id": "dm-lifestyle-en",
+      "keywords": [
+        "food",
+        "meals",
+        "physical activity",
+        "exercise",
+        "weight",
+        "balanced",
+        "diabetes",
+        "control",
+        "lifestyle"
+      ],
+      "lang": "en",
+      "licence": "original text; CDC source public domain",
+      "section": "3 Food and activity",
+      "source": "MEDIGUIDE-DM",
+      "text": "Balanced meals, regular physical activity and weight management support diabetes control alongside the treatment plan agreed with the clinician.",
+      "url": "https://www.cdc.gov/diabetes/testing/index.html"
+    },
+    {
+      "id": "dm-lifestyle-ar",
+      "keywords": [
+        "طعام",
+        "وجبات",
+        "نشاط بدني",
+        "رياضة",
+        "وزن",
+        "سيطرة",
+        "سكري",
+        "متوازنة"
+      ],
+      "lang": "ar",
+      "licence": "original text; CDC source public domain",
+      "section": "3 الطعام والنشاط",
+      "source": "MEDIGUIDE-DM",
+      "text": "الوجبات المتوازنة والنشاط البدني المنتظم وضبط الوزن تدعم السيطرة على السكري إلى جانب خطة العلاج المتفق عليها مع الطبيب.",
+      "url": "https://www.cdc.gov/diabetes/testing/index.html"
+    },
+    {
+      "id": "asthma-triggers-en",
+      "keywords": [
+        "asthma",
+        "triggers",
+        "trigger",
+        "smoke",
+        "dust",
+        "cold air",
+        "infections",
+        "avoid",
+        "symptoms"
+      ],
+      "lang": "en",
+      "licence": "original text; CDC source public domain",
+      "section": "2 Triggers",
+      "source": "MEDIGUIDE-ASTHMA",
+      "text": "Common asthma triggers include tobacco smoke, dust, cold air and respiratory infections; avoiding known triggers helps prevent symptoms.",
+      "url": "https://www.cdc.gov/asthma/about/index.html"
+    },
+    {
+      "id": "asthma-triggers-ar",
+      "keywords": [
+        "ربو",
+        "محفزات",
+        "دخان",
+        "غبار",
+        "هواء بارد",
+        "التهابات",
+        "تجنب",
+        "أعراض"
+      ],
+      "lang": "ar",
+      "licence": "original text; CDC source public domain",
+      "section": "2 المحفزات",
+      "source": "MEDIGUIDE-ASTHMA",
+      "text": "من محفزات الربو الشائعة دخان التبغ والغبار والهواء البارد والتهابات الجهاز التنفسي، وتجنب المحفزات المعروفة يساعد على الوقاية من الأعراض.",
+      "url": "https://www.cdc.gov/asthma/about/index.html"
+    },
+    {
+      "id": "red-stroke-en",
+      "keywords": [
+        "stroke",
+        "signs",
+        "face",
+        "arm weakness",
+        "speech",
+        "suddenly",
+        "emergency"
+      ],
+      "lang": "en",
+      "licence": "original text; CDC source public domain",
+      "section": "2 Stroke signs",
+      "source": "MEDIGUIDE-RED",
+      "text": "Stroke signs include face drooping, arm weakness and speech difficulty; if these appear suddenly, call emergency services immediately.",
+      "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html"
+    },
+    {
+      "id": "red-stroke-ar",
+      "keywords": [
+        "علامات السكتة",
+        "سكتة دماغية",
+        "وجه",
+        "ضعف الذراع",
+        "صعوبة الكلام",
+        "فجأة",
+        "طوارئ"
+      ],
+      "lang": "ar",
+      "licence": "original text; CDC source public domain",
+      "section": "2 علامات السكتة",
+      "source": "MEDIGUIDE-RED",
+      "text": "تشمل علامات السكتة الدماغية تدلي الوجه وضعف الذراع وصعوبة الكلام، وإذا ظهرت فجأة فاطلب الطوارئ فورًا.",
+      "url": "https://www.cdc.gov/heart-disease/about/heart-attack.html"
+    }
+  ]
+}

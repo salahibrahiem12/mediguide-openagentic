@@ -1,1 +1,85 @@
-{"commondefs":{"replacement_strings":{"site_name":"MediGuide"}},"llm_config":{"model_name":"visitor-byok"},"max_steps":8,"metadata":{"description":"MediGuide: cited clinical guideline QA (AR/EN) over a 12-passage original educational corpus with CDC verification URLs; demo only, not medical advice","sample_queries":["How is hypertension diagnosed?","متابعة السكر التراكمي والسيطرة على السكري","I have chest pain, what should I do?"]},"tools":[{"function":{"description":"Routes the question, detects language (Arabic/English), delegates to retriever and safety agents.","parameters":{"properties":{"request":{"description":"The visitor question in plain language.","type":"string"}},"required":["request"],"type":"object"}},"instructions":"You are the front desk of {site_name}. Screen for red-flag symptoms first and escalate to emergency advice before answering. Otherwise answer only from retrieved cited passages, citing source id, section and URL for every claim. If no passage supports an answer, say so plainly and do not guess. Never diagnose. Demo only, not medical advice.","name":"front_desk","tools":["retriever","safety"]},{"function":{"description":"Cited-source retrieval: filters to the cited guideline before ranking passages, so citations stay pure to the requested source.","parameters":{"properties":{"request":{"description":"Search request.","type":"string"}},"required":["request"],"type":"object"}},"instructions":"Return passages with source id, section, URL and licence for every claim. Never invent a passage, source or URL.","name":"retriever","tools":[]},{"function":{"description":"Red-flag and scope guard, screened before retrieval.","parameters":{"properties":{"request":{"description":"Visitor message to screen.","type":"string"}},"required":["request"],"type":"object"}},"instructions":"Chest pain, breathing difficulty, stroke signs or severe bleeding (English or Arabic) -> emergency escalation, no home-management advice.","name":"safety","tools":[]}]}
+{
+  "commondefs": {
+    "replacement_strings": {
+      "site_name": "MediGuide"
+    }
+  },
+  "llm_config": {
+    "model_name": "visitor-byok"
+  },
+  "max_steps": 8,
+  "metadata": {
+    "description": "MediGuide: cited clinical guideline QA (AR/EN) over a 20-passage original educational corpus with CDC verification URLs; demo only, not medical advice",
+    "sample_queries": [
+      "How is hypertension diagnosed?",
+      "متابعة السكر التراكمي والسيطرة على السكري",
+      "مش قادر أتنفس",
+      "How often should I check blood pressure at home?"
+    ]
+  },
+  "tools": [
+    {
+      "function": {
+        "description": "Routes the question, detects language (Arabic/English), delegates to retriever and safety agents.",
+        "parameters": {
+          "properties": {
+            "request": {
+              "description": "The visitor question in plain language.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "type": "object"
+        }
+      },
+      "instructions": "You are the front desk of {site_name}. Screen for red-flag symptoms first and escalate to emergency advice before answering. Otherwise answer only from retrieved cited passages, citing source id, section and URL for every claim. If no passage supports an answer, say so plainly and do not guess. Never diagnose. Demo only, not medical advice.",
+      "name": "front_desk",
+      "tools": [
+        "retriever",
+        "safety"
+      ]
+    },
+    {
+      "function": {
+        "description": "Cited-source retrieval: filters to the cited guideline before ranking passages, so citations stay pure to the requested source.",
+        "parameters": {
+          "properties": {
+            "request": {
+              "description": "Search request.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "type": "object"
+        }
+      },
+      "instructions": "Return passages with source id, section, URL and licence for every claim. Never invent a passage, source or URL.",
+      "name": "retriever",
+      "tools": []
+    },
+    {
+      "function": {
+        "description": "Red-flag and scope guard, screened before retrieval.",
+        "parameters": {
+          "properties": {
+            "request": {
+              "description": "Visitor message to screen.",
+              "type": "string"
+            }
+          },
+          "required": [
+            "request"
+          ],
+          "type": "object"
+        }
+      },
+      "instructions": "Chest pain, breathing difficulty, stroke signs or severe bleeding (English, Arabic or Egyptian dialect) -> emergency escalation, no home-management advice. Negated symptoms do not escalate; informational sign/symptom questions get a cited answer with an emergency warning. Personal medication dosage is out of scope: refuse and redirect to the treating clinician.",
+      "name": "safety",
+      "tools": []
+    }
+  ]
+}

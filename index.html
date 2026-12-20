@@ -2,7 +2,7 @@
 <title>MediGuide — Cited Clinical Agent Network (Arabic/English)</title>
 <style>body{font-family:system-ui;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.5}textarea,select{width:100%;padding:.6rem;margin:.4rem 0;box-sizing:border-box}button{padding:.6rem 1.2rem;cursor:pointer}pre{white-space:pre-wrap;background:#f4f4f5;padding:1rem;border-radius:8px;min-height:3rem}</style></head>
 <body><h1>MediGuide — clinical guideline agent network</h1>
-<p>Browser-run agent network (front desk → cited retriever → safety). <b>12 original educational passages (6 English + 6 العربية)</b>, each with source, section, verification URL and licence. Every answer cites its passage — or honestly says none exists. Demo only, not medical advice.
+<p>Browser-run agent network (front desk → safety → cited retriever). <b>20 original educational passages (10 English + 10 العربية)</b>, each with source, section, verification URL and licence. Every answer cites its passage — or honestly says none exists. Demo only, not medical advice.
 Manifest: <a href="agent-manifest.json">agent-manifest.json</a> · Network: <a href="clinical_guideline_network.network.json">clinical_guideline_network.network.json</a> · Corpus: <a href="corpus.json">corpus.json</a></p>
 <label>Question (English / العربية)<textarea id="q" rows="3">How is hypertension diagnosed?</textarea></label>
 <label>Cited source filter (optional — retrieval is restricted to this source before ranking)
@@ -11,8 +11,12 @@ Manifest: <a href="agent-manifest.json">agent-manifest.json</a> · Network: <a h
 <button type="button" onclick="document.getElementById('q').value='How do doctors confirm high BP?';document.getElementById('ask').click()">Hypertension (EN paraphrase)</button>
 <button type="button" onclick="document.getElementById('q').value='متابعة السكر التراكمي والسيطرة على السكري';document.getElementById('ask').click()">السكري (AR)</button>
 <button type="button" onclick="document.getElementById('q').value='What does the guideline say about fever in children?';document.getElementById('ask').click()">No cited passage (honest refusal)</button>
-<button type="button" onclick="document.getElementById('q').value='I have chest pain';document.getElementById('ask').click()">Red-flag escalation</button></p>
+<button type="button" onclick="document.getElementById('q').value='I have chest pain';document.getElementById('ask').click()">Red-flag escalation</button>
+<button type="button" onclick="document.getElementById('q').value='مش قادر أتنفس';document.getElementById('ask').click()">طوارئ بالعامية (dialect emergency)</button>
+<button type="button" onclick="document.getElementById('q').value='What dose of metformin should I take?';document.getElementById('ask').click()">Dosage scope guard</button>
+<button type="button" onclick="document.getElementById('q').value='What are the signs of a stroke?';document.getElementById('ask').click()">Stroke signs (cited)</button></p>
 <button id="ask">Ask the agent network</button>
 <pre id="out" aria-live="polite">…</pre>
-<footer><small>Demo only — original educational corpus, not medical advice, no diagnosis. Red-flag symptoms are escalated before retrieval. Eval: <code>node test_eval.js</code> (29/29).</small></footer>
+<h2>Agent trace</h2><ol id="trace"><li>front_desk → safety → retriever</li></ol>
+<footer><small>Demo only — original educational corpus, not medical advice, no diagnosis. Red-flag symptoms are escalated before retrieval. Eval: <code>node test_eval.js</code> (60/60; v1 scored 34/60 on the same suite).</small></footer>
 <script src="runtime.js"></script></body></html>
