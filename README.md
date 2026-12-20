@@ -20,4 +20,4 @@ verification URL and licence — or honestly says no cited passage answers it.
   on out-of-corpus questions, red-flag escalation EN+AR, citation surface).
 - Manifest sample queries are all answerable from the corpus (or escalate).
 
-Live demo (previous build): https://salahibrahiem12.github.io/mediguide-openagentic/
+Live demo: https://salahibrahiem12.github.io/mediguide-openagentic/
