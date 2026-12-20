@@ -1,13 +1,18 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MediGuide — Agentic Web (demo)</title>
-<style>body{font-family:system-ui;max-width:760px;margin:2rem auto;padding:0 1rem}textarea,select{width:100%;padding:.6rem;margin:.4rem 0}button{padding:.6rem 1.2rem}pre{white-space:pre-wrap;background:#f4f4f5;padding:1rem;border-radius:8px}</style></head>
+<title>MediGuide — Cited Clinical Agent Network (Arabic/English)</title>
+<style>body{font-family:system-ui;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.5}textarea,select{width:100%;padding:.6rem;margin:.4rem 0;box-sizing:border-box}button{padding:.6rem 1.2rem;cursor:pointer}pre{white-space:pre-wrap;background:#f4f4f5;padding:1rem;border-radius:8px;min-height:3rem}</style></head>
 <body><h1>MediGuide — clinical guideline agent network</h1>
-<p>Browser-run agent network (front desk → cited retriever → safety). <b>Synthetic demo corpus</b>, not medical advice. Manifest: <a href="agent-manifest.json">agent-manifest.json</a> · Network: <a href="clinical_guideline_network.network.json">clinical_guideline_network.network.json</a></p>
+<p>Browser-run agent network (front desk → cited retriever → safety). <b>12 original educational passages (6 English + 6 العربية)</b>, each with source, section, verification URL and licence. Every answer cites its passage — or honestly says none exists. Demo only, not medical advice.
+Manifest: <a href="agent-manifest.json">agent-manifest.json</a> · Network: <a href="clinical_guideline_network.network.json">clinical_guideline_network.network.json</a> · Corpus: <a href="corpus.json">corpus.json</a></p>
 <label>Question (English / العربية)<textarea id="q" rows="3">How is hypertension diagnosed?</textarea></label>
-<label>Cited source filter (optional)<select id="src"><option value="">— any source —</option><option>DEMO-HTN-2026</option><option>DEMO-DM-2026</option><option>DEMO-ASTHMA-2026</option></select></label>
-<p>Try: <button type="button" onclick="document.getElementById('q').value='How is hypertension diagnosed?';document.getElementById('ask').click()">Hypertension (EN)</button>
-<button type="button" onclick="document.getElementById('q').value='متابعة السكر التراكمي';document.getElementById('ask').click()">السكري (AR)</button>
+<label>Cited source filter (optional — retrieval is restricted to this source before ranking)
+<select id="src"><option value="">— any source —</option><option>MEDIGUIDE-HTN</option><option>MEDIGUIDE-DM</option><option>MEDIGUIDE-ASTHMA</option><option>MEDIGUIDE-RED</option></select></label>
+<p>Try:
+<button type="button" onclick="document.getElementById('q').value='How do doctors confirm high BP?';document.getElementById('ask').click()">Hypertension (EN paraphrase)</button>
+<button type="button" onclick="document.getElementById('q').value='متابعة السكر التراكمي والسيطرة على السكري';document.getElementById('ask').click()">السكري (AR)</button>
+<button type="button" onclick="document.getElementById('q').value='What does the guideline say about fever in children?';document.getElementById('ask').click()">No cited passage (honest refusal)</button>
 <button type="button" onclick="document.getElementById('q').value='I have chest pain';document.getElementById('ask').click()">Red-flag escalation</button></p>
-<button id="ask">Ask the agent network</button><pre id="out">…</pre>
-<footer><small>Demo only — synthetic corpus, not medical advice, no diagnosis. Every answer cites its source passage or honestly says none exists.</small></footer>
+<button id="ask">Ask the agent network</button>
+<pre id="out" aria-live="polite">…</pre>
+<footer><small>Demo only — original educational corpus, not medical advice, no diagnosis. Red-flag symptoms are escalated before retrieval. Eval: <code>node test_eval.js</code> (29/29).</small></footer>
 <script src="runtime.js"></script></body></html>
